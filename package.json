@@ -468,7 +468,7 @@
     "ci-backend": "clojure -X:dev:ee:ee-dev:drivers:drivers-dev:eastwood && clojure -X:dev:test",
     "ci-frontend": "bun run lint && bun run test",
     "clean-cypress-artifacts": "rm -R -f cypress/",
-    "clean-dev:cljs": "rm -rf target/cljs_dev/*",
+    "clean-dev:cljs": "rm -rf target/cljs_dev",
     "clean-dev:js": "rm -rf resources/frontend_client/app/dist target/classes/frontend_client/app/dist",
     "clean-release:cljs": "rm -rf target/cljs_release/*",
     "clean:cljs": "bun install && bun run clean-dev:cljs && bun run clean-release:cljs",
